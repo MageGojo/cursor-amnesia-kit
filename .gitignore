@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Kit runtime cache (never commit; created next to the installed tools)
+.cursor/tmp/
+tmp/session-map/
+tmp/session-cache/
+
+# OS / editor
+.DS_Store
+*.swp
